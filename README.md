@@ -66,7 +66,7 @@
 
 ## 许可
 
-作品按 **[CC BY-NC 4.0](LICENSE)** 发布，并附带一项**[补充许可](ADDITIONAL_PERMISSIONS.md)**：允许个人创作者拿平台的创作激励和观众的打赏。范围是仓库里的全部内容，包括 Unity 的脚本和着色器。
+作品按 **[CC BY-NC 4.0](LICENSE)** 发布，并附带一项 **[补充许可](ADDITIONAL_PERMISSIONS.md)**：允许个人创作者拿平台的创作激励和观众的打赏。范围是仓库里的全部内容，包括 Unity 的脚本和着色器。
 
 | 用途                    | 可以吗           |
 | --------------------- | ------------- |
@@ -82,7 +82,7 @@
 
 发布时写上作者、来源和许可，例如：
 
-> 模型 / 场景：BrumaireParis，来自 https://github.com/BrumaireParis/magical-girl-snow-square，CC BY-NC 4.0
+> 模型 / 场景：BrumaireParis，来自 <https://github.com/BrumaireParis/magical-girl-snow-square>，CC BY-NC 4.0
 
 ## 制作说明
 

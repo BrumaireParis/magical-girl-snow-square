@@ -79,7 +79,7 @@ Cameras: `Cam_Front`, `Cam_High` and `Cam_Near`. The ice is at height 0, units a
 
 Name the author, the source and the licence, for example:
 
-> Model / scene: BrumaireParis, from https://github.com/BrumaireParis/magical-girl-snow-square, CC BY-NC 4.0
+> Model / scene: BrumaireParis, from <https://github.com/BrumaireParis/magical-girl-snow-square>, CC BY-NC 4.0
 
 ## Notes
 

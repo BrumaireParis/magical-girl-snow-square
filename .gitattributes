@@ -1,0 +1,8 @@
+* text=auto
+*.md text eol=lf
+LICENSE text eol=lf
+*.blend binary
+*.fbx binary
+*.glb binary
+*.png binary
+*.jpg binary
